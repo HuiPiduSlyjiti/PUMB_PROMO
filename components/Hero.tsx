@@ -1,7 +1,7 @@
 import React from 'react';
 import BankCard from './UI/BankCard';
 import Button from './Button';
-import { REFERRAL_LINK } from '../constants';
+import { REFERRAL_LINK, HERO_AVATARS } from '../constants';
 import { CheckCircle2 } from 'lucide-react';
 
 const Hero: React.FC = () => {
@@ -39,8 +39,8 @@ const Hero: React.FC = () => {
               </Button>
               <div className="flex items-center gap-4 text-sm text-slate-500 px-4">
                  <div className="flex -space-x-2">
-                    {[1,2,3].map(i => (
-                        <img key={i} className="inline-block h-8 w-8 rounded-full ring-2 ring-white" src={`https://picsum.photos/32/32?random=${i+10}`} alt=""/>
+                    {HERO_AVATARS.map((src, i) => (
+                        <img key={i} className="inline-block h-8 w-8 rounded-full ring-2 ring-white object-cover" src={src} alt="User avatar"/>
                     ))}
                  </div>
                  <p>Вже приєдналось <br/> <span className="font-bold text-slate-700">1200+ людей</span></p>
